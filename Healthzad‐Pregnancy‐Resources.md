@@ -152,11 +152,11 @@ Results are estimates and may vary depending on individual health factors. Calcu
 
 ## See also
 
-* Pregnancy planning resources on Healthzad
+* [Pregnancy planning resources](https://www.healthzad.com) on Healthzad
 * Maternal health articles
 * Childbirth preparation guides
 * Fertility and ovulation calculators
-* Pregnancy due date estimation tools
+* [Pregnancy due date estimation tools](https://www.healthzad.com/#:~:text=week%2040-,Pregnancy%20calculators,-Due%20Date%20Calculator)
 
 ---
 
