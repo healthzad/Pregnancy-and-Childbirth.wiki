@@ -15,7 +15,7 @@
 * [[Childbirth and Labor](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#childbirth-and-labor)](#childbirth-and-labor)
 * [[Postpartum and Newborn Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#postpartum-and-newborn-care)](#postpartum-and-newborn-care)
 * [[Nutrition and Fitness](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#nutrition-and-fitness)](#nutrition-and-fitness)
-* [[Financial and Lifestyle Planning](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#financial-and-lifestyle-planning](#financial-and-lifestyle-planning)
+* [[Financial and Lifestyle Planning](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#financial-and-lifestyle-planning)](#financial-and-lifestyle-planning)
 * [[Editorial Approach](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#editorial-approach)](#editorial-approach)
 * [[Educational Disclaimer](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#educational-disclaimer)](#educational-disclaimer)
 * [[External Links](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#external-links)](#external-links)
