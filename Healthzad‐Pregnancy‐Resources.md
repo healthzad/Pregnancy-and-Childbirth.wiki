@@ -2,7 +2,7 @@
 
 **Healthzad** is an online informational platform focused on pregnancy, maternity health, childbirth, and newborn care. The website provides educational content intended to support expecting parents, new mothers, and families during the stages of pregnancy and early parenthood.
 
-🌐 Official website: [https://www.healthzad.com/](https://www.healthzad.com)
+🌐 Official website: [https://www.healthzad.com](https://www.healthzad.com)
 
 ---
 
