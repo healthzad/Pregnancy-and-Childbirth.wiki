@@ -150,6 +150,50 @@ Results are estimates and may vary depending on individual health factors. Calcu
 
 ---
 
+
+## Pregnancy Month By Month
+
+Follow the baby’s development month by month, from the very first beginning until birth.
+
+* Month 1 – The beginning of life
+
+* Month 2 – Tiny features start forming
+
+* Month 3 – Baby starts moving
+
+* Month 4 – Growth and development
+
+* Month 5 – Baby can hear sounds
+
+* Month 6 – Stronger movements
+
+* Month 7 – Rapid brain development
+
+* Month 8 – Almost ready for birth
+
+* Month 9 – Time to meet your baby
+
+---
+## Pregnancy Week By Week
+
+Explore pregnancy week by week and discover the changes happening at every stage.
+
+* Week 1–4 – Implantation and early development
+
+* Week 5–8 – Heartbeat and organs forming
+
+* Week 9–12 – Baby starts to look human
+
+* Week 13–16 – Growth and movement
+
+* Week 17–20 – Feeling the first kicks
+
+* Week 21–28 – Rapid growth phase
+
+* Week 29–36 – Baby gains weight
+
+* Week 37–40 – Full term and ready for birth
+
 ## See also
 
 * [Pregnancy planning resources](https://www.healthzad.com) on Healthzad
