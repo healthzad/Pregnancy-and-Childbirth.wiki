@@ -20,6 +20,8 @@
 * [[Fertility & Ovulation Calculators](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#fertility--ovulation)
 * [[Pregnancy & Due Date Calculators](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#pregnancy--due-date)
 * [[Editorial Approach](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#editorial-approach)
+* [[Pregnancy Month By Month](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#pregnancy-month-by-month)
+* [[Pregnancy Week By Week](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#pregnancy-week-by-week)
 * [[Educational Disclaimer](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#educational-disclaimer)
 * [[External Links](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#external-links)
 
@@ -151,7 +153,7 @@ Results are estimates and may vary depending on individual health factors. Calcu
 ---
 
 
-## Pregnancy Month By Month
+## [Pregnancy Month By Month ](https://www.healthzad.com/#:~:text=Pregnancy%20Month%20By%20Month)
 
 Follow the baby’s development month by month, from the very first beginning until birth.
 
@@ -174,7 +176,7 @@ Follow the baby’s development month by month, from the very first beginning un
 * Month 9 – Time to meet your baby
 
 ---
-## Pregnancy Week By Week
+## [Pregnancy Week By Week](https://www.healthzad.com/#:~:text=Pregnancy%20Week%20By%20Week)
 
 Explore pregnancy week by week and discover the changes happening at every stage.
 
