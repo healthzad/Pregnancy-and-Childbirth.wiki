@@ -2,23 +2,23 @@
 
 **Healthzad** is an online informational platform focused on pregnancy, maternity health, childbirth, and newborn care. The website provides educational content intended to support expecting parents, new mothers, and families during the stages of pregnancy and early parenthood.
 
-🌐 Official website: [https://www.healthzad.com](https://www.healthzad.com)
+🌐 Official website: [https://www.healthzad.com/](https://www.healthzad.com)
 
 ---
 
-## Contents
+## Table of Contents
 
-* [[Overview](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#overview)](#overview)
-* [[Scope of Content](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#scope-of-content)](#scope-of-content)
-* [[Pregnancy Planning and Preconception Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#pregnancy-planning-and-preconception-care)](#pregnancy-planning-and-preconception-care)
-* [[Maternal Health and Pregnancy](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#maternal-health-and-pregnancy)](#maternal-health-and-pregnancy)
-* [[Childbirth and Labor](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#childbirth-and-labor)](#childbirth-and-labor)
-* [[Postpartum and Newborn Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#postpartum-and-newborn-care)](#postpartum-and-newborn-care)
-* [[Nutrition and Fitness](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#nutrition-and-fitness)](#nutrition-and-fitness)
-* [[Financial and Lifestyle Planning](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#financial-and-lifestyle-planning)](#financial-and-lifestyle-planning)
-* [[Editorial Approach](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#editorial-approach)](#editorial-approach)
-* [[Educational Disclaimer](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#educational-disclaimer)](#educational-disclaimer)
-* [[External Links](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#external-links)](#external-links)
+* [[Overview](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#overview)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#overview)
+* [[Scope of Content](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#scope-of-content)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#scope-of-content)
+* [[Pregnancy Planning and Preconception Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#pregnancy-planning-and-preconception-care)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#pregnancy-planning-and-preconception-care)
+* [[Maternal Health and Pregnancy](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#maternal-health-and-pregnancy)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#maternal-health-and-pregnancy)
+* [[Childbirth and Labor](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#childbirth-and-labor)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#childbirth-and-labor)
+* [[Postpartum and Newborn Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#postpartum-and-newborn-care)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#postpartum-and-newborn-care)
+* [[Nutrition and Fitness](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#nutrition-and-fitness)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#nutrition-and-fitness)
+* [[Financial and Lifestyle Planning](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#financial-and-lifestyle-planning)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#financial-and-lifestyle-planning)
+* [[Editorial Approach](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#editorial-approach)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#editorial-approach)
+* [[Educational Disclaimer](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#educational-disclaimer)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#educational-disclaimer)
+* [[External Links](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#external-links)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/_new#external-links)
 
 ---
 
