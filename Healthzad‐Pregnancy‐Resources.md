@@ -8,20 +8,17 @@
 
 ## Table of Contents
 
-* [[Overview](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#overview)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#overview)
-* [[Scope of Content](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#scope-of-content)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#scope-of-content)
-* [[Pregnancy Planning and Preconception Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#pregnancy-planning-and-preconception-care)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#pregnancy-planning-and-preconception-care)
-* [[Maternal Health and Pregnancy](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#maternal-health-and-pregnancy)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#maternal-health-and-pregnancy)
-* [[Childbirth and Labor](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#childbirth-and-labor)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#childbirth-and-labor)
-* [[Postpartum and Newborn Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#postpartum-and-newborn-care)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#postpartum-and-newborn-care)
-* [[Nutrition and Fitness](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#nutrition-and-fitness)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#nutrition-and-fitness)
-* [[Financial and Lifestyle Planning](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#financial-and-lifestyle-planning)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#financial-and-lifestyle-planning)
-* [[Calculators](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#calculators)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#calculators)
-* [[Methodology](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#methodology)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#methodology)
-* [[See also](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#see-also)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#see-also)
-* [[Editorial Approach](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#editorial-approach)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#editorial-approach)
-* [[Educational Disclaimer](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#educational-disclaimer)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#educational-disclaimer)
-* [[External Links](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#external-links)](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#external-links)
+* [[Overview](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#overview)
+* [[Scope of Content](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#scope-of-content)
+* [[Pregnancy Planning and Preconception Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#pregnancy-planning-and-preconception-care)
+* [[Maternal Health and Pregnancy](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#maternal-health-and-pregnancy)
+* [[Childbirth and Labor](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#childbirth-and-labor)
+* [[Postpartum and Newborn Care](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#postpartum-and-newborn-care)
+* [[Nutrition and Fitness](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#nutrition-and-fitness)
+* [[Financial and Lifestyle Planning](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#financial-and-lifestyle-planning)
+* [[Editorial Approach](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#editorial-approach)
+* [[Educational Disclaimer](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#educational-disclaimer)
+* [[External Links](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Pregnancy%E2%80%90Resources#external-links)
 
 ---
 
