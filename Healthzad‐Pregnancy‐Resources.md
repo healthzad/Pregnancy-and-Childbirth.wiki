@@ -20,7 +20,7 @@
 * [[Fertility & Ovulation Calculators](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#fertility--ovulation)
 * [[Pregnancy & Due Date Calculators](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#pregnancy--due-date)
 * [[Editorial Approach](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#editorial-approach)
-* [[Pregnancy Month By Month](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#pregnancy-month-by-month)
+* [[Pregnancy Month By Month](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#pregnancy-month-by-month-)
 * [[Pregnancy Week By Week](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#pregnancy-week-by-week)
 * [[Educational Disclaimer](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#educational-disclaimer)
 * [[External Links](https://github.com/healthzad/Pregnancy-and-Childbirth/wiki/Healthzad%E2%80%90Pregnancy%E2%80%90Resources#external-links)
